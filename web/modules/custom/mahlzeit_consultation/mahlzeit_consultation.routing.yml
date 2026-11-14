@@ -8,10 +8,28 @@ mahlzeit_consultation.form:
   options:
     no_cache: true
 
+mahlzeit_consultation.kinder_kurs:
+  path: '/kinder-kurs'
+  defaults:
+    _controller: '\Drupal\mahlzeit_consultation\Controller\KinderKursController::form'
+    _title: 'Kinder Kurs'
+  requirements:
+    _permission: 'access content'
+  options:
+    no_cache: true
+
 mahlzeit_consultation.admin:
   path: '/admin/content/consultation-requests'
   defaults:
     _controller: '\Drupal\mahlzeit_consultation\Controller\ConsultationAdminController::listing'
     _title: 'Consultation requests'
+  requirements:
+    _permission: 'administer mahlzeit consultation requests'
+
+mahlzeit_consultation.kinder_kurs_admin:
+  path: '/admin/content/kinder-kurs-requests'
+  defaults:
+    _controller: '\Drupal\mahlzeit_consultation\Controller\KinderKursAdminController::listing'
+    _title: 'Kinder Kurs requests'
   requirements:
     _permission: 'administer mahlzeit consultation requests'

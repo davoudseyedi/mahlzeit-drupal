@@ -86,18 +86,6 @@ final class ConsultationForm extends FormBase {
       '#default_value' => 'email',
       '#required' => TRUE,
     ];
-    $form['preferred_time'] = [
-      '#type' => 'textfield',
-      '#title' => $this->t('Preferred time'),
-      '#description' => $this->t('For example: weekday evenings or Saturday morning.'),
-    ];
-    $form['message'] = [
-      '#type' => 'textarea',
-      '#title' => $this->t('What would you like help with?'),
-      '#rows' => 5,
-      '#required' => TRUE,
-      '#attributes' => ['placeholder' => $this->t('Tell us about your goals, schedule or questions.')],
-    ];
     $form['actions'] = [
       '#type' => 'actions',
     ];

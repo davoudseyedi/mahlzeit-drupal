@@ -1,0 +1,93 @@
+<section class="kinder-kurs-page">
+  <div class="kinder-kurs-hero-band">
+    <div class="kinder-kurs-bubbles kinder-kurs-bubbles--hero" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="container">
+      <header class="kinder-kurs-hero">
+        <div class="kinder-kurs-hero__copy">
+          <div class="kinder-kurs-kicker"><span aria-hidden="true">✿</span><span>Kinderkurs</span><span class="kinder-kurs-kicker__dot" aria-hidden="true"></span></div>
+          <h1>{{ 'A playful start to a foreign language.'|t }}</h1>
+          <p>{{ 'Tell us about the learner and we will help you find a Kinder Kurs that fits your family.'|t }}</p>
+          <div class="kinder-kurs-age-pills" aria-label="Student age groups">
+            <span>3–6</span>
+            <span>7–11</span>
+            <span>12–17</span>
+          </div>
+          <small class="kinder-kurs-hero__caption">{{ 'Age-appropriate foreign language practice'|t }}</small>
+        </div>
+
+        <div class="kinder-kurs-hero__art">
+          <div class="kinder-kurs-hero__sun" aria-hidden="true"></div>
+          <div class="kinder-kurs-art-note kinder-kurs-art-note--yellow" aria-hidden="true"><strong>30</strong><small>min</small></div>
+          <div class="kinder-kurs-art-note kinder-kurs-art-note--pink" aria-hidden="true">✦</div>
+          <img src="/themes/custom/mahlzeit/images/kinderkurs-child.png" alt="A cheerful child ready to learn a foreign language">
+        </div>
+      </header>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="kinder-kurs-benefits">
+      <div class="kinder-kurs-bubbles kinder-kurs-bubbles--benefits" aria-hidden="true"><span></span><span></span><span></span></div>
+      <article class="kinder-kurs-benefit kinder-kurs-benefit--green">
+        <span class="kinder-kurs-benefit__number">01</span>
+        <div>
+          <strong>{{ 'Age-appropriate foreign language practice'|t }}</strong>
+          <small>3–6 · 7–11 · 12–17</small>
+        </div>
+      </article>
+      <article class="kinder-kurs-benefit kinder-kurs-benefit--yellow">
+        <span class="kinder-kurs-benefit__number">02</span>
+        <div>
+          <strong>{{ 'A recommended 30-minute lesson'|t }}</strong>
+          <small>{{ '30 minutes'|t }}</small>
+        </div>
+      </article>
+      <article class="kinder-kurs-benefit kinder-kurs-benefit--pink">
+        <span class="kinder-kurs-benefit__icon" aria-hidden="true">✦</span>
+        <div>
+          <strong>{{ 'A good first lesson starts here.'|t }}</strong>
+          <small>Kinderkurs</small>
+        </div>
+      </article>
+    </div>
+
+    <div class="kinder-kurs-main">
+      <div class="kinder-kurs-bubbles kinder-kurs-bubbles--main" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="kinder-kurs-sidebar">
+        <aside class="kinder-kurs-guide">
+          <div class="kinder-kurs-guide__sticker" aria-hidden="true">✦</div>
+          <span class="kinder-kurs-guide__eyebrow">Kinderkurs</span>
+          <h2>{{ 'A good first lesson starts here.'|t }}</h2>
+          <ul>
+            <li><span aria-hidden="true">✓</span>{{ 'Age-appropriate foreign language practice'|t }}</li>
+            <li><span aria-hidden="true">✓</span>{{ 'A recommended 30-minute lesson'|t }}</li>
+          </ul>
+          <p>{{ 'After you submit the form, our team will review the details and contact you with the next step.'|t }}</p>
+        </aside>
+
+        <article class="kinder-kurs-play-card">
+          <div class="kinder-kurs-play-card__copy">
+            <span class="kinder-kurs-play-card__eyebrow">Play time</span>
+            <h3>{{ 'A playful start to a foreign language.'|t }}</h3>
+            <small>3–6 · 7–11 · 12–17</small>
+          </div>
+          <div class="kinder-kurs-play-card__art">
+            <div aria-hidden="true"></div>
+            <img src="/themes/custom/mahlzeit/images/kinderkurs-boy-ball.png" alt="A young boy playing with a colorful ball">
+          </div>
+        </article>
+      </div>
+
+      <div id="kinder-kurs-form" class="kinder-kurs-form-card">
+        <div class="kinder-kurs-form-card__header">
+          <span class="kinder-kurs-form-card__step">01</span>
+          <div>
+            <span class="kinder-kurs-form-card__eyebrow">Kinderkurs</span>
+            <strong>{{ 'A recommended 30-minute lesson'|t }}</strong>
+          </div>
+        </div>
+        {{ form }}
+      </div>
+    </div>
+  </div>
+</section>

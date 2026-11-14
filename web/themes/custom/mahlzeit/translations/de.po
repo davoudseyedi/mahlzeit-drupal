@@ -585,3 +585,267 @@ msgstr "Wobei möchtest du Hilfe?"
 
 msgid "Tell us about your goals, schedule or questions."
 msgstr "Erzähl uns von deinen Zielen, deinem Zeitplan oder deinen Fragen."
+
+msgid "Kinder Kurs"
+msgstr "Kinder Kurs"
+
+msgid "A playful start to a foreign language."
+msgstr "Spielerisch eine Fremdsprache lernen."
+
+msgid "Tell us about the learner and we will help you find a Kinder Kurs that fits your family."
+msgstr "Erzähl uns etwas über den Lernenden und wir helfen dir, einen passenden Kinder Kurs für deine Familie zu finden."
+
+msgid "A good first lesson starts here."
+msgstr "Eine gute erste Stunde beginnt hier."
+
+msgid "Age-appropriate foreign language practice"
+msgstr "Altersgerechtes Fremdsprachentraining"
+
+msgid "A recommended 30-minute lesson"
+msgstr "Eine empfohlene 30-minütige Unterrichtsstunde"
+
+msgid "A time that works for your family"
+msgstr "Eine Zeit, die zu deiner Familie passt"
+
+msgid "After you submit the form, our team will review the details and contact you with the next step."
+msgstr "Nach dem Absenden prüft unser Team die Angaben und meldet sich mit dem nächsten Schritt bei dir."
+
+msgid "Thanks — we will review the Kinder Kurs request and get back to you soon."
+msgstr "Danke – wir prüfen die Kinder-Kurs-Anfrage und melden uns bald bei dir."
+
+msgid "Tell us about the learner and we will help you find the right Kinder Kurs next step."
+msgstr "Erzähl uns etwas über den Lernenden. Wir helfen dir beim nächsten Schritt für den Kinder Kurs."
+
+msgid "Personal information"
+msgstr "Persönliche Informationen"
+
+msgid "Are you a parent or a student?"
+msgstr "Bist du Elternteil oder Schüler/in?"
+
+msgid "Parent"
+msgstr "Elternteil"
+
+msgid "Student"
+msgstr "Schüler/in"
+
+msgid "Your full name"
+msgstr "Dein vollständiger Name"
+
+msgid "Enter your full name"
+msgstr "Gib deinen vollständigen Namen ein"
+
+msgid "Enter your email address"
+msgstr "Gib deine E-Mail-Adresse ein"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Choose a country"
+msgstr "Land auswählen"
+
+msgid "Germany"
+msgstr "Deutschland"
+
+msgid "Austria"
+msgstr "Österreich"
+
+msgid "Switzerland"
+msgstr "Schweiz"
+
+msgid "United Kingdom"
+msgstr "Vereinigtes Königreich"
+
+msgid "United States"
+msgstr "Vereinigte Staaten"
+
+msgid "Canada"
+msgstr "Kanada"
+
+msgid "Netherlands"
+msgstr "Niederlande"
+
+msgid "France"
+msgstr "Frankreich"
+
+msgid "Türkiye"
+msgstr "Türkei"
+
+msgid "Iran"
+msgstr "Iran"
+
+msgid "Other"
+msgstr "Andere"
+
+msgid "City"
+msgstr "Stadt"
+
+msgid "City or state"
+msgstr "Stadt oder Bundesland"
+
+msgid "Country code"
+msgstr "Ländervorwahl"
+
+msgid "Mobile phone"
+msgstr "Mobiltelefon"
+
+msgid "Enter a valid contact number"
+msgstr "Gib eine gültige Kontaktnummer ein"
+
+msgid "Time zone"
+msgstr "Zeitzone"
+
+msgid "Choose a time zone"
+msgstr "Zeitzone auswählen"
+
+msgid "Student information"
+msgstr "Informationen zum Lernenden"
+
+msgid "Student age group"
+msgstr "Altersgruppe des Lernenden"
+
+msgid "Child (2–12)"
+msgstr "Kind (2–12)"
+
+msgid "Teen (13–17)"
+msgstr "Teenager (13–17)"
+
+msgid "Adult (18+)"
+msgstr "Erwachsene/r (18+)"
+
+msgid "Student age"
+msgstr "Alter des Lernenden"
+
+msgid "Recommended lesson duration"
+msgstr "Empfohlene Unterrichtsdauer"
+
+msgid "30 minutes"
+msgstr "30 Minuten"
+
+msgid "Student gender"
+msgstr "Geschlecht des Lernenden"
+
+msgid "Boy"
+msgstr "Junge"
+
+msgid "Girl"
+msgstr "Mädchen"
+
+msgid "Prefer not to say"
+msgstr "Möchte ich nicht angeben"
+
+msgid "Student’s native language"
+msgstr "Muttersprache des Lernenden"
+
+msgid "Native language"
+msgstr "Muttersprache"
+
+msgid "Language the student wants to learn"
+msgstr "Sprache, die der Lernende lernen möchte"
+
+msgid "Choose a language"
+msgstr "Sprache auswählen"
+
+msgid "German"
+msgstr "Deutsch"
+
+msgid "Foreign language"
+msgstr "Fremdsprache"
+
+msgid "English"
+msgstr "Englisch"
+
+msgid "French"
+msgstr "Französisch"
+
+msgid "Spanish"
+msgstr "Spanisch"
+
+msgid "Italian"
+msgstr "Italienisch"
+
+msgid "Current language level"
+msgstr "Aktuelles Sprachniveau"
+
+msgid "Choose a level"
+msgstr "Niveau auswählen"
+
+msgid "No previous knowledge"
+msgstr "Keine Vorkenntnisse"
+
+msgid "Availability"
+msgstr "Verfügbarkeit"
+
+msgid "Select all times that could work for the lesson."
+msgstr "Wähle alle Zeiten aus, die für den Unterricht passen könnten."
+
+msgid "Morning"
+msgstr "Morgens"
+
+msgid "Afternoon"
+msgstr "Nachmittags"
+
+msgid "Evening"
+msgstr "Abends"
+
+msgid "Weekdays"
+msgstr "Wochentage"
+
+msgid "Weekend"
+msgstr "Wochenende"
+
+msgid "Other preferences"
+msgstr "Weitere Wünsche"
+
+msgid "Weekend only"
+msgstr "Nur am Wochenende"
+
+msgid "I am flexible"
+msgstr "Ich bin flexibel"
+
+msgid "More information"
+msgstr "Weitere Informationen"
+
+msgid "How did you hear about us?"
+msgstr "Wie hast du von uns erfahren?"
+
+msgid "Choose an option"
+msgstr "Option auswählen"
+
+msgid "Search engine"
+msgstr "Suchmaschine"
+
+msgid "Social media"
+msgstr "Soziale Medien"
+
+msgid "Friend or family"
+msgstr "Freund/in oder Familie"
+
+msgid "Recommendation"
+msgstr "Empfehlung"
+
+msgid "Anything else we should know?"
+msgstr "Gibt es noch etwas, das wir wissen sollten?"
+
+msgid "Tell us about your goals or questions."
+msgstr "Erzähl uns von deinen Zielen oder Fragen."
+
+msgid "I have read and agree to the terms and conditions."
+msgstr "Ich habe die Allgemeinen Geschäftsbedingungen gelesen und stimme ihnen zu."
+
+msgid "Request a free trial lesson"
+msgstr "Kostenlose Probestunde anfragen"
+
+msgid "Please select at least one availability option."
+msgstr "Bitte wähle mindestens eine verfügbare Zeit aus."
+
+msgid "Please enter an age between 2 and 99."
+msgstr "Bitte gib ein Alter zwischen 2 und 99 ein."
+
+msgid "Learning plan"
+msgstr "Lernplan"
+
+msgid "No Kinder Kurs requests yet."
+msgstr "Noch keine Kinder-Kurs-Anfragen vorhanden."
+
+msgid "New requests submitted through the Kinder Kurs form will appear here."
+msgstr "Neue Anfragen aus dem Kinder-Kurs-Formular erscheinen hier."
