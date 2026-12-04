@@ -4,3 +4,18 @@ mahlzeit_consultation.admin:
   route_name: mahlzeit_consultation.admin
   parent: system.admin_content
   weight: 20
+
+mahlzeit_consultation.kinder_kurs_admin:
+  title: 'Kinder Kurs requests'
+  description: 'Review requests submitted through the Kinder Kurs form.'
+  route_name: mahlzeit_consultation.kinder_kurs_admin
+  parent: system.admin_content
+  weight: 21
+
+mahlzeit_consultation.kinder_kurs:
+  title: 'Kinderkurs'
+  description: 'Find a foreign language course for children.'
+  route_name: mahlzeit_consultation.kinder_kurs
+  menu_name: main
+  weight: 20
+

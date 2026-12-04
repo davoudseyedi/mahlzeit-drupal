@@ -1,0 +1,36 @@
+<div class="consultation-admin-page kinder-kurs-admin-page">
+  {% if requests %}
+    <div class="table-responsive">
+      <table>
+        <thead>
+          <tr>
+            <th>{{ 'Received'|t }}</th>
+            <th>{{ 'Contact'|t }}</th>
+            <th>{{ 'Student'|t }}</th>
+            <th>{{ 'Learning plan'|t }}</th>
+            <th>{{ 'More information'|t }}</th>
+            <th>{{ 'Status'|t }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for request in requests %}
+            <tr>
+              <td>{{ request.created|date('M d, Y · H:i') }}</td>
+              <td><strong>{{ request.name }}</strong><br><a href="mailto:{{ request.email }}">{{ request.email }}</a><br><small>{{ request.phone }}</small></td>
+              <td><strong>{{ request.student_age_group }}</strong><br><small>{{ request.student_gender|replace({'_': ' '})|capitalize }}</small></td>
+              <td><strong>{{ request.learning_language }}</strong><br><small>{{ request.lesson_duration }}</small></td>
+              <td class="consultation-admin-message">{% if request.heard_from %}<small>{{ request.heard_from }}</small><br>{% endif %}{{ request.more_information ?: '—' }}</td>
+              <td><span class="consultation-status">{{ request.status|capitalize }}</span></td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <div class="consultation-admin-empty">
+      <span aria-hidden="true">✦</span>
+      <h2>{{ 'No Kinder Kurs requests yet.'|t }}</h2>
+      <p>{{ 'New requests submitted through the Kinder Kurs form will appear here.'|t }}</p>
+    </div>
+  {% endif %}
+</div>

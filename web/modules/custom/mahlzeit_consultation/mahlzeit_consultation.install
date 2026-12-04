@@ -75,5 +75,148 @@ function mahlzeit_consultation_schema(): array {
         'created' => ['created'],
       ],
     ],
+    'mahlzeit_kinder_kurs_request' => mahlzeit_consultation_kinder_kurs_schema(),
   ];
+}
+
+/**
+ * Returns the schema for Kinder Kurs trial lesson requests.
+ */
+function mahlzeit_consultation_kinder_kurs_schema(): array {
+  return [
+    'description' => 'Kinder Kurs trial lesson requests submitted through the public form.',
+    'fields' => [
+      'id' => [
+        'type' => 'serial',
+        'not null' => TRUE,
+      ],
+      'contact_role' => [
+        'type' => 'varchar',
+        'length' => 20,
+        'not null' => TRUE,
+      ],
+      'name' => [
+        'type' => 'varchar',
+        'length' => 160,
+        'not null' => TRUE,
+      ],
+      'email' => [
+        'type' => 'varchar',
+        'length' => 254,
+        'not null' => TRUE,
+      ],
+      'country' => [
+        'type' => 'varchar',
+        'length' => 100,
+        'not null' => TRUE,
+      ],
+      'city' => [
+        'type' => 'varchar',
+        'length' => 120,
+        'not null' => TRUE,
+      ],
+      'phone_country_code' => [
+        'type' => 'varchar',
+        'length' => 12,
+        'not null' => TRUE,
+      ],
+      'phone' => [
+        'type' => 'varchar',
+        'length' => 60,
+        'not null' => TRUE,
+      ],
+      'timezone' => [
+        'type' => 'varchar',
+        'length' => 80,
+        'not null' => TRUE,
+      ],
+      'student_age_group' => [
+        'type' => 'varchar',
+        'length' => 20,
+        'not null' => TRUE,
+      ],
+      'student_age' => [
+        'type' => 'int',
+        'not null' => TRUE,
+      ],
+      'lesson_duration' => [
+        'type' => 'varchar',
+        'length' => 20,
+        'not null' => TRUE,
+        'default' => '30 minutes',
+      ],
+      'student_gender' => [
+        'type' => 'varchar',
+        'length' => 20,
+        'not null' => TRUE,
+      ],
+      'native_language' => [
+        'type' => 'varchar',
+        'length' => 80,
+        'not null' => TRUE,
+      ],
+      'learning_language' => [
+        'type' => 'varchar',
+        'length' => 80,
+        'not null' => TRUE,
+      ],
+      'language_level' => [
+        'type' => 'varchar',
+        'length' => 30,
+        'not null' => TRUE,
+      ],
+      'availability' => [
+        'type' => 'text',
+        'size' => 'big',
+        'not null' => FALSE,
+      ],
+      'heard_from' => [
+        'type' => 'varchar',
+        'length' => 80,
+        'not null' => FALSE,
+      ],
+      'more_information' => [
+        'type' => 'text',
+        'size' => 'big',
+        'not null' => FALSE,
+      ],
+      'consent' => [
+        'type' => 'int',
+        'size' => 'tiny',
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+      'status' => [
+        'type' => 'varchar',
+        'length' => 20,
+        'not null' => TRUE,
+        'default' => 'new',
+      ],
+      'created' => [
+        'type' => 'int',
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+      'changed' => [
+        'type' => 'int',
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+    ],
+    'primary key' => ['id'],
+    'indexes' => [
+      'status' => ['status'],
+      'created' => ['created'],
+    ],
+  ];
+}
+
+/**
+ * Creates the Kinder Kurs request table for existing installations.
+ */
+function mahlzeit_consultation_update_11001(): void {
+  $schema = \Drupal::database()->schema();
+  if (!$schema->tableExists('mahlzeit_kinder_kurs_request')) {
+    $schema->createTable('mahlzeit_kinder_kurs_request', mahlzeit_consultation_kinder_kurs_schema());
+  }
 }

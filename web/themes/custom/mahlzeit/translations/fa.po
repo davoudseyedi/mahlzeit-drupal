@@ -585,3 +585,267 @@ msgstr "در چه زمینه‌ای کمک می‌خواهی؟"
 
 msgid "Tell us about your goals, schedule or questions."
 msgstr "درباره هدف‌ها، برنامه زمانی یا پرسش‌هایت بگو."
+
+msgid "Kinder Kurs"
+msgstr "Kinder Kurs"
+
+msgid "A playful start to a foreign language."
+msgstr "شروعی شاد برای یادگیری یک زبان خارجی."
+
+msgid "Tell us about the learner and we will help you find a Kinder Kurs that fits your family."
+msgstr "درباره زبان‌آموز بگو تا به شما کمک کنیم کلاس Kinder Kurs مناسب خانواده‌تان را پیدا کنید."
+
+msgid "A good first lesson starts here."
+msgstr "اولین درس خوب از اینجا شروع می‌شود."
+
+msgid "Age-appropriate foreign language practice"
+msgstr "تمرین زبان خارجی متناسب با سن"
+
+msgid "A recommended 30-minute lesson"
+msgstr "یک درس پیشنهادی ۳۰ دقیقه‌ای"
+
+msgid "A time that works for your family"
+msgstr "زمانی مناسب برای خانواده شما"
+
+msgid "After you submit the form, our team will review the details and contact you with the next step."
+msgstr "پس از ارسال فرم، تیم ما اطلاعات را بررسی می‌کند و برای قدم بعدی با شما تماس می‌گیرد."
+
+msgid "Thanks — we will review the Kinder Kurs request and get back to you soon."
+msgstr "ممنون؛ درخواست Kinder Kurs را بررسی می‌کنیم و به‌زودی با شما تماس می‌گیریم."
+
+msgid "Tell us about the learner and we will help you find the right Kinder Kurs next step."
+msgstr "درباره زبان‌آموز بگویید. برای قدم بعدی Kinder Kurs راهنمایی‌تان می‌کنیم."
+
+msgid "Personal information"
+msgstr "اطلاعات شخصی"
+
+msgid "Are you a parent or a student?"
+msgstr "شما والد هستید یا زبان‌آموز؟"
+
+msgid "Parent"
+msgstr "والد"
+
+msgid "Student"
+msgstr "زبان‌آموز"
+
+msgid "Your full name"
+msgstr "نام و نام خانوادگی شما"
+
+msgid "Enter your full name"
+msgstr "نام و نام خانوادگی خود را وارد کنید"
+
+msgid "Enter your email address"
+msgstr "آدرس ایمیل خود را وارد کنید"
+
+msgid "Country"
+msgstr "کشور"
+
+msgid "Choose a country"
+msgstr "کشور را انتخاب کنید"
+
+msgid "Germany"
+msgstr "آلمان"
+
+msgid "Austria"
+msgstr "اتریش"
+
+msgid "Switzerland"
+msgstr "سوئیس"
+
+msgid "United Kingdom"
+msgstr "بریتانیا"
+
+msgid "United States"
+msgstr "ایالات متحده"
+
+msgid "Canada"
+msgstr "کانادا"
+
+msgid "Netherlands"
+msgstr "هلند"
+
+msgid "France"
+msgstr "فرانسه"
+
+msgid "Türkiye"
+msgstr "ترکیه"
+
+msgid "Iran"
+msgstr "ایران"
+
+msgid "Other"
+msgstr "سایر"
+
+msgid "City"
+msgstr "شهر"
+
+msgid "City or state"
+msgstr "شهر یا استان"
+
+msgid "Country code"
+msgstr "پیش‌شماره کشور"
+
+msgid "Mobile phone"
+msgstr "شماره موبایل"
+
+msgid "Enter a valid contact number"
+msgstr "یک شماره تماس معتبر وارد کنید"
+
+msgid "Time zone"
+msgstr "منطقه زمانی"
+
+msgid "Choose a time zone"
+msgstr "منطقه زمانی را انتخاب کنید"
+
+msgid "Student information"
+msgstr "اطلاعات زبان‌آموز"
+
+msgid "Student age group"
+msgstr "گروه سنی زبان‌آموز"
+
+msgid "Child (2–12)"
+msgstr "کودک (۲ تا ۱۲ سال)"
+
+msgid "Teen (13–17)"
+msgstr "نوجوان (۱۳ تا ۱۷ سال)"
+
+msgid "Adult (18+)"
+msgstr "بزرگسال (۱۸ سال به بالا)"
+
+msgid "Student age"
+msgstr "سن زبان‌آموز"
+
+msgid "Recommended lesson duration"
+msgstr "مدت پیشنهادی درس"
+
+msgid "30 minutes"
+msgstr "۳۰ دقیقه"
+
+msgid "Student gender"
+msgstr "جنسیت زبان‌آموز"
+
+msgid "Boy"
+msgstr "پسر"
+
+msgid "Girl"
+msgstr "دختر"
+
+msgid "Prefer not to say"
+msgstr "ترجیح می‌دهم نگویم"
+
+msgid "Student’s native language"
+msgstr "زبان مادری زبان‌آموز"
+
+msgid "Native language"
+msgstr "زبان مادری"
+
+msgid "Language the student wants to learn"
+msgstr "زبانی که زبان‌آموز می‌خواهد یاد بگیرد"
+
+msgid "Choose a language"
+msgstr "زبان را انتخاب کنید"
+
+msgid "German"
+msgstr "آلمانی"
+
+msgid "Foreign language"
+msgstr "زبان خارجی"
+
+msgid "English"
+msgstr "انگلیسی"
+
+msgid "French"
+msgstr "فرانسوی"
+
+msgid "Spanish"
+msgstr "اسپانیایی"
+
+msgid "Italian"
+msgstr "ایتالیایی"
+
+msgid "Current language level"
+msgstr "سطح فعلی زبان"
+
+msgid "Choose a level"
+msgstr "سطح را انتخاب کنید"
+
+msgid "No previous knowledge"
+msgstr "بدون دانش قبلی"
+
+msgid "Availability"
+msgstr "زمان‌های در دسترس"
+
+msgid "Select all times that could work for the lesson."
+msgstr "همه زمان‌هایی را که برای درس مناسب هستند انتخاب کنید."
+
+msgid "Morning"
+msgstr "صبح"
+
+msgid "Afternoon"
+msgstr "بعدازظهر"
+
+msgid "Evening"
+msgstr "عصر"
+
+msgid "Weekdays"
+msgstr "روزهای کاری"
+
+msgid "Weekend"
+msgstr "آخر هفته"
+
+msgid "Other preferences"
+msgstr "ترجیحات دیگر"
+
+msgid "Weekend only"
+msgstr "فقط آخر هفته"
+
+msgid "I am flexible"
+msgstr "من انعطاف‌پذیر هستم"
+
+msgid "More information"
+msgstr "اطلاعات بیشتر"
+
+msgid "How did you hear about us?"
+msgstr "چطور با ما آشنا شدید؟"
+
+msgid "Choose an option"
+msgstr "یک گزینه را انتخاب کنید"
+
+msgid "Search engine"
+msgstr "موتور جست‌وجو"
+
+msgid "Social media"
+msgstr "شبکه‌های اجتماعی"
+
+msgid "Friend or family"
+msgstr "دوست یا خانواده"
+
+msgid "Recommendation"
+msgstr "معرفی و پیشنهاد"
+
+msgid "Anything else we should know?"
+msgstr "نکته دیگری هست که باید بدانیم؟"
+
+msgid "Tell us about your goals or questions."
+msgstr "درباره هدف‌ها یا پرسش‌هایتان بگویید."
+
+msgid "I have read and agree to the terms and conditions."
+msgstr "شرایط و قوانین را خوانده‌ام و با آن موافقم."
+
+msgid "Request a free trial lesson"
+msgstr "درخواست جلسه آزمایشی رایگان"
+
+msgid "Please select at least one availability option."
+msgstr "لطفاً حداقل یک زمان در دسترس را انتخاب کنید."
+
+msgid "Please enter an age between 2 and 99."
+msgstr "لطفاً سنی بین ۲ تا ۹۹ وارد کنید."
+
+msgid "Learning plan"
+msgstr "برنامه یادگیری"
+
+msgid "No Kinder Kurs requests yet."
+msgstr "هنوز درخواستی برای Kinder Kurs ثبت نشده است."
+
+msgid "New requests submitted through the Kinder Kurs form will appear here."
+msgstr "درخواست‌های جدید ارسال‌شده از فرم Kinder Kurs اینجا نمایش داده می‌شوند."

@@ -17,11 +17,25 @@ function mahlzeit_consultation_theme(array $existing, string $type, string $them
       'template' => 'consultation-page',
       'path' => $path . '/templates',
     ],
+    'mahlzeit_kinder_kurs_page' => [
+      'variables' => [
+        'form' => NULL,
+      ],
+      'template' => 'kinder-kurs-page',
+      'path' => $path . '/templates',
+    ],
     'mahlzeit_consultation_admin' => [
       'variables' => [
         'requests' => [],
       ],
       'template' => 'consultation-admin',
+      'path' => $path . '/templates',
+    ],
+    'mahlzeit_kinder_kurs_admin' => [
+      'variables' => [
+        'requests' => [],
+      ],
+      'template' => 'kinder-kurs-admin',
       'path' => $path . '/templates',
     ],
   ];

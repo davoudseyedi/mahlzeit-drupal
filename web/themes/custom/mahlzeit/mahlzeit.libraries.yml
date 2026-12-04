@@ -17,6 +17,7 @@ global:
       css/pages/vocabulary-fixes.css: {}
       css/pages/home-vocabulary.css: {}
       css/pages/consultation.css: {}
+      css/pages/kinder-kurs.css: {}
       css/pages/blog-detail.css: {}
       css/pages/blog-filter.css: {}
       css/pages/footer.css: {}

@@ -3,3 +3,7 @@ services:
     class: Drupal\mahlzeit_consultation\Service\ConsultationService
     arguments:
       - '@database'
+  mahlzeit_consultation.kinder_kurs:
+    class: Drupal\mahlzeit_consultation\Service\KinderKursService
+    arguments:
+      - '@database'
